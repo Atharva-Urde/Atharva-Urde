@@ -1,24 +1,28 @@
-
-
 <div align="center">
-
-# ATHARVA URDE
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:160D2B,100:512080&height=160&section=header&text=ATHARVA%20URDE&fontSize=45&fontColor=FFFFFF&fontAlignY=45&desc=CYBERSECURITY%20%7C%20SECURITY%20OPERATIONS%20%7C%20DIGITAL%20FORENSICS&descSize=13&descAlignY=75&animation=fadeIn" width="100%" alt="Atharva Urde Cybersecurity Banner"/>
-
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="assets/atharva_github_banner.gif" width="100%" alt="Atharva Urde - Cybersecurity"/>
+  </a>
 </div>
 
-<img align="right" src="assets/hacker-penguin.gif" width="230" alt="Hacker Penguin working on a laptop"/>
+<br/>
 
-### `whoami`
+<img align="right" src="./hacker-penguin.gif" width="230" alt="Hacker Penguin working on a laptop"/>
 
-I'm **Atharva Urde**, a final-year Electronics & Telecommunication Engineering student passionate about cybersecurity, security operations, digital forensics, and practical security research.
+<h3>Hey there! I'm Atharva Urde 👋</h3>
 
-- 🔐 Focus: SOC Operations, SIEM & Threat Detection
+**Cybersecurity Enthusiast | SOC Analyst Aspirant | Digital Forensics**
+
+`Building. Investigating. Securing.`
+
+I'm a final-year Electronics & Telecommunication Engineering student passionate about cybersecurity, security operations, digital forensics, and practical security research.
+
+I enjoy understanding how systems work, investigating suspicious activity, and building solutions to real-world security problems.
+
+- 🔐 Focus: Security Operations, SIEM & Threat Detection
 - 🕵️ Exploring: Digital Forensics & Incident Response
 - 💻 Working with: Linux, Python, Splunk & Networking
 - 📍 Pune, India
-- 🎯 Aspiring SOC Analyst
+- 🎯 Goal: Building a career in Cybersecurity
 
 <br clear="right"/>
 
@@ -30,7 +34,7 @@ I'm **Atharva Urde**, a final-year Electronics & Telecommunication Engineering s
 - 🛡️ Interested in SOC operations and defensive security.
 - 🔍 Experience with forensic investigations and evidence handling.
 - 🧪 Building practical cybersecurity projects and home labs.
-- 🤝 Co-Founder & Vice President of Protocol Cyber Security Club.
+- 🤝 Co-Founder & Vice President of PROTOCOL Cyber Security Club.
 - 📚 Always learning, experimenting, and improving.
 
 ---
@@ -110,28 +114,37 @@ I'm **Atharva Urde**, a final-year Electronics & Telecommunication Engineering s
 
 <h3 align="left">💼 Experience & Leadership</h3>
 
-**Cybersecurity Analyst Intern | CyberArt**
-- Worked on digital forensic investigations and evidence handling.
-- Contributed to forensic reporting and SHA-256 hash verification.
+**Cybersecurity Analyst Intern | CyberArt Solutions Pvt. Ltd.**
+
+`January 2026 – February 2026`
+
+- Assisted with digital forensic investigations and digital evidence examination.
+- Performed SHA-256 hashing to verify digital evidence integrity.
+- Supported client investigations and forensic documentation.
 
 **Cybersecurity Intern | NIIT Foundation**
-- Completed a 4-week virtual internship in Cybersecurity with AI.
-- January 2026.
 
-**Co-Founder & Vice President | Protocol Cyber Security Club**
-- Helped establish and lead the college cybersecurity community.
-- Organized cybersecurity awareness initiatives and technical events.
+`January 2026`
+
+- Completed a 4-week virtual internship in Cybersecurity with AI.
+
+**Co-Founder & Vice President | PROTOCOL Cyber Security Club**
+
+`November 2024 – Present`
+
+- Help lead a 50+ member cybersecurity community.
+- Coordinated cybersecurity workshops, hands-on labs and CTF activities.
+- Helped organize Cyber Hunt activities involving approximately 150 participants.
 
 ---
 
 <h3 align="left">🏆 Certifications & Achievements</h3>
 
-- ISC2 Certified in Cybersecurity (CC) — **Examination Passed**
-- Certified Cyber Security Expert — IIT Guwahati
-- Cisco Certified Junior Cybersecurity Analyst
-- TryHackMe — Top 25%
-- Hackdata CTF — Top 5%
-- Null Origin International CTF — Top 5% (Team Protocol)
+- ISC2 Certified in Cybersecurity (CC) — Examination provisionally passed; final certification decision pending.
+- Cyber Security Expert Micro-Credit Program — IIT Guwahati.
+- Cisco Certified Junior Cybersecurity Analyst.
+- TryHackMe — Top 20% globally.
+- Null Origin International CTF — Top 5% with Team PROTOCOL.
 
 ---
 
@@ -155,7 +168,7 @@ I'm **Atharva Urde**, a final-year Electronics & Telecommunication Engineering s
 <a href="https://github.com/Atharva-Urde">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/hackwithatharva">
+<a href="YOUR_LINKEDIN_URL">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 </p>
