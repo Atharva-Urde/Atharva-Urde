@@ -1,6 +1,6 @@
 <div align="center">
   <a href="YOUR_PORTFOLIO_URL">
-    <img src="atharva_github_banner.gif" width="100%" alt="Atharva Urde - Cybersecurity"/>
+    <img src="atharva_hacker_pixel_banner.gif" width="100%" alt="Atharva Urde - Cybersecurity"/>
   </a>
 </div>
 
