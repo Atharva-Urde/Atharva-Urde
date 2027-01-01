@@ -132,15 +132,15 @@ I enjoy understanding how systems work, investigating suspicious activity, and b
 
 `November 2024 – Present`
 
-- Help lead a 50+ member cybersecurity community.
+- Help lead a 70+ member cybersecurity community.
 - Coordinated cybersecurity workshops, hands-on labs and CTF activities.
-- Helped organize Cyber Hunt activities involving approximately 150 participants.
+- Helped organize Cybersecurity Awareness activities impacting approximately 400+ student community.
 
 ---
 
 <h3 align="left">🏆 Certifications & Achievements</h3>
 
-- ISC2 Certified in Cybersecurity (CC) — Examination provisionally passed; final certification decision pending.
+- ISC2 Certified in Cybersecurity (CC)
 - Cyber Security Expert Micro-Credit Program — IIT Guwahati.
 - Cisco Certified Junior Cybersecurity Analyst.
 - TryHackMe — Top 20% globally.
